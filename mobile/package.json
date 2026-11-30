@@ -1,0 +1,32 @@
+{
+  "name": "moncap-mobile",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --experimental-transform-types src/domain/__tests__/productivity.test.ts src/repositories/__tests__/repositories.test.ts src/repositories/__tests__/programme.test.ts src/repositories/__tests__/reajustement.test.ts src/services/__tests__/syncService.test.ts src/services/__tests__/aiService.test.ts src/services/__tests__/phase4Ai.test.ts"
+  },
+  "dependencies": {
+    "expo": "~52.0.0",
+    "expo-asset": "~11.0.1",
+    "expo-constants": "~17.0.3",
+    "expo-crypto": "~14.0.0",
+    "expo-font": "~13.0.1",
+    "expo-keep-awake": "~14.0.1",
+    "expo-local-authentication": "~15.0.0",
+    "expo-notifications": "~0.29.0",
+    "expo-secure-store": "~14.0.0",
+    "expo-sqlite": "~15.1.4",
+    "expo-status-bar": "~2.0.0",
+    "react": "18.3.1",
+    "react-native": "0.76.9"
+  },
+  "devDependencies": {
+    "@types/react": "~18.3.12",
+    "typescript": "~5.6.3"
+  }
+}
